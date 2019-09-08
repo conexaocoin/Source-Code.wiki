@@ -189,7 +189,7 @@ TEAM MEMBERS
 The Connection Coin team consists of a team of professionals in the financial, technology and blockchain sectors.
 
                                 
-Amilton de Cristo
+                               Amilton de Cristo
                Digital nomad with a passion for finance, technology
         and donations. Founder and CEO of Coin Connection - COINN.
  
@@ -199,12 +199,12 @@ Amilton de Cristo
 
 
 				 
-Naha fogaca
-Software Development Manager
-Relations International Relations
-VICE - PROJECT PRESIDENT
-Coin Connection - COINN
-
+                             Naha fogaca
+                      Software Development Manager
+                   Relations International Relations
+                       VICE - PROJECT PRESIDENT
+                       Coin Connection - COINN
+                               ![linkdin](http://www.myiconfinder.com/uploads/iconsets/256-256-24b94135588e53512e7e54197044da0e-linked.png)
 
  
 
